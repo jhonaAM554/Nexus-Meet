@@ -1,0 +1,62 @@
+{
+  "project_info": {
+    "project_number": "812335086237",
+    "project_id": "nexusmeet-68bb6",
+    "storage_bucket": "nexusmeet-68bb6.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:812335086237:android:9d1fb16d1e47d4c7ca7274",
+        "android_client_info": {
+          "package_name": "com.example.nexusmeet"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "812335086237-4l9lbtl4f7i65u0nn177qg7cbjkndsm0.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nexusmeet",
+            "certificate_hash": "05a918382e6cbdb100504ce5f0778d0b2cefb960"
+          }
+        },
+        {
+          "client_id": "812335086237-rlm3gaeb30urprs4el77vr0567ftl0ie.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.nexusmeet",
+            "certificate_hash": "a6dfeabeb378b6283050a37c6384cc80a52a5149"
+          }
+        },
+        {
+          "client_id": "812335086237-cke9b4fpdhv76l6eoqh2fk444gdie9mn.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAiuQaK23_M78mO6FT-DWEGzk_5oG5r17U"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "812335086237-cke9b4fpdhv76l6eoqh2fk444gdie9mn.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "812335086237-kgmr8ad2v1oubhjciipjea2fekqtc0hc.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.nexusmeet"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

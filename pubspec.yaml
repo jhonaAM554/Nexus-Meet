@@ -1,0 +1,105 @@
+name: nexusmeet
+description: "A new Flutter project."
+
+publish_to: 'none'
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.4
+
+
+dependencies:
+
+  flutter:
+    sdk: flutter
+
+
+  flutter_localizations:
+    sdk: flutter  
+
+
+  cupertino_icons: ^1.0.8
+
+
+  # Conexión con API REST Laravel
+  http: ^1.2.2
+
+
+  # Guardar JWT de forma segura
+  flutter_secure_storage: ^10.0.0
+
+
+  # Manejo de estado
+  provider: ^6.1.5+1
+
+
+  # Guardar configuraciones locales
+  shared_preferences: ^2.5.3
+
+
+  # WebSocket Laravel Reverb
+  pusher_channels_flutter: ^2.4.0
+
+  image_picker: ^1.2.0
+
+  file_picker: ^10.3.2
+  
+  mime: ^2.0.0
+
+  http_parser: ^4.1.2
+
+  path: ^1.9.0
+
+  url_launcher: ^6.3.2
+
+  open_filex: ^4.7.0
+  
+  dio: ^5.9.0
+
+  path_provider: ^2.1.5
+
+  permission_handler: ^11.3.1
+  
+  firebase_core: ^4.12.1
+  
+  firebase_auth: ^6.5.6
+
+  google_sign_in: ^7.2.0
+
+
+  sensors_plus: ^6.1.1
+
+  geolocator: ^13.0.2
+
+  battery_plus: ^6.2.1
+
+  flutter_compass: ^0.8.1
+
+  light_sensor: ^3.0.0
+
+
+
+dev_dependencies:
+
+  flutter_test:
+    sdk: flutter
+
+  flutter_lints: ^6.0.0
+
+  flutter_launcher_icons: ^0.14.4
+
+
+flutter_launcher_icons:
+  android: true
+  ios: false
+  image_path: "assets/images/nexusmeet_logo.png"
+  min_sdk_android: 21
+
+
+flutter:
+
+  uses-material-design: true
+
+  assets:
+    - assets/images/logo.png
